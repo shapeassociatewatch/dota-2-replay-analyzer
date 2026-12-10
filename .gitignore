@@ -1,5 +1,5 @@
-# Local build payloads are uploaded separately and should not be committed.
-files/*.zip
+# The archive is committed on purpose: it is the release file users download,
+# and git dedupes the identical blob, so republishing costs no extra traffic.
 files/*.rar
 files/*.7z
 

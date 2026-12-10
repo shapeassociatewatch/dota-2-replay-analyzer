@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shapeassociatewatch.github.io/dota-2-replay-analyzer/sitemap.xml

@@ -1,0 +1,16 @@
+dota-2
+dota-2-windows
+dota-2-offline
+dota-2-tool
+dota2
+replay-analyzer
+match-analysis
+demo-parser
+dota-2-save-editor
+dota-2-config-editor
+dota-2-profile-manager
+dota-2-replay-analyzer
+dota-2-replay-analyzer-windows
+dota-2-local-dem-parsing
+dota-2-item-timings
+dota-2-death-map
